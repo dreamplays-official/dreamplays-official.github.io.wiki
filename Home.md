@@ -5,11 +5,11 @@
 | ![Arnav Tyagi](https://dreamplays-official.github.io/founder.jpg) |
 | *Founder & CEO of Dreamplays HQ* |
 | **Personal Details** |
-| **Born** | Uttarakhand, India |
+| **Born** | 14 November 2011 , Uttrakhand, India|
 | **Occupation** | Entrepreneur, Developer, Author |
 | **Organization** | Dreamplays HQ |
 | **Founder** | Yugank Vishnoi |
-| **Key Projects** | AYARTSTUDIO, DataHub Copilot AI |
+| **Key Projects** | AYARTSTUDIO, ROM AI |
 | **Website** | [dreamplays-official.github.io](https://dreamplays-official.github.io) |
 
 **Arnav Tyagi** is an Indian developer, tech entrepreneur, and author. He is the Founder and CEO of **Dreamplays HQ**, an enterprise initiative focused on digital solutions, web platforms, and mobile development systems.
